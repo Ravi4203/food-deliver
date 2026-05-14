@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CraveBox - Delicious Food at Your Doorstep</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-utensils"></i>
+                <span>CraveBox</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#how-it-works" class="nav-link">How to Order</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <div class="lang-selector">
+                    <i class="fas fa-globe"></i>
+                    <select class="lang-select">
+                        <option value="en">EN</option>
+                        <option value="es">ES</option>
+                        <option value="fr">FR</option>
+                    </select>
+                </div>
+                <button class="cart-btn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </button>
+                <button class="order-btn">Order Now</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="highlight">Delicious</span> Food
+                    <br>Delivered to Your Door
+                </h1>
+                <p class="hero-description">
+                    Experience the finest cuisine from top restaurants, delivered fresh and hot to your doorstep in minutes.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary">
+                        <i class="fas fa-play"></i>
+                        Order Now
+                    </button>
+                    <button class="btn-secondary">
+                        <i class="fas fa-phone"></i>
+                        Call Us
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-label">Restaurants</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">10K+</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">30min</span>
+                        <span class="stat-label">Delivery Time</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="food-image-container">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=500&h=600&fit=crop&crop=center" alt="Delicious Pizza" class="food-image">
+                    <div class="floating-elements">
+                        <div class="floating-icon icon-1">
+                            <i class="fas fa-pizza-slice"></i>
+                        </div>
+                        <div class="floating-icon icon-2">
+                            <i class="fas fa-hamburger"></i>
+                        </div>
+                        <div class="floating-icon icon-3">
+                            <i class="fas fa-ice-cream"></i>
+                        </div>
+                        <div class="floating-icon icon-4">
+                            <i class="fas fa-coffee"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-bg-elements">
+            <div class="bg-circle circle-1"></div>
+            <div class="bg-circle circle-2"></div>
+            <div class="bg-circle circle-3"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose CraveBox?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Fast Delivery</h3>
+                    <p>Get your food delivered in 30 minutes or less, guaranteed fresh and hot.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Safe & Secure</h3>
+                    <p>Contactless delivery with secure payment options for your peace of mind.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Quality Food</h3>
+                    <p>Only the best restaurants and freshest ingredients make it to your plate.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>24/7 Support</h3>
+                    <p>Round-the-clock customer support to help you with any questions or issues.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works & Demo Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How to Order</h2>
+            <p class="section-subtitle">Experience our seamless ordering process</p>
+            <div class="demo-container">
+                <div class="demo-steps">
+                    <div class="demo-step active" data-step="1">
+                        <div class="step-icon"><i class="fas fa-search"></i></div>
+                        <h3>1. Choose Food</h3>
+                        <p>Browse our extensive menu of delicious options.</p>
+                    </div>
+                    <div class="demo-step" data-step="2">
+                        <div class="step-icon"><i class="fas fa-shopping-cart"></i></div>
+                        <h3>2. Add to Cart</h3>
+                        <p>Select your items and proceed to checkout.</p>
+                    </div>
+                    <div class="demo-step" data-step="3">
+                        <div class="step-icon"><i class="fas fa-motorcycle"></i></div>
+                        <h3>3. Fast Delivery</h3>
+                        <p>Track your order right to your doorstep.</p>
+                    </div>
+                </div>
+                
+                <!-- Live Demo Widget with New User Guide -->
+                <div class="demo-app">
+                    <div class="demo-notch"></div>
+                    <div class="demo-header">
+                        <i class="fas fa-utensils"></i> App Demo
+                    </div>
+                    
+                    <div class="demo-screens">
+                        <!-- Tutorial Screen 1 -->
+                        <div class="demo-screen tutorial-screen active" data-screen="0">
+                            <div class="tutorial-content">
+                                <div class="tutorial-icon"><i class="fas fa-hand-pointer"></i></div>
+                                <h4>Welcome to CraveBox!</h4>
+                                <p>Let's take a quick tour on how to order your favorite food.</p>
+                            </div>
+                        </div>
+
+                        <!-- Tutorial Screen 2 -->
+                        <div class="demo-screen tutorial-screen" data-screen="1">
+                            <div class="tutorial-content">
+                                <div class="tutorial-icon"><i class="fas fa-cart-plus"></i></div>
+                                <h4>Easy Ordering</h4>
+                                <p>Just browse our menu and click 'Add' on the items you love! It goes right to your live cart.</p>
+                            </div>
+                        </div>
+
+                        <!-- Live Interactive Screen 3 -->
+                        <div class="demo-screen step-1-screen" data-screen="2">
+                            <h4 style="margin: 0 0 1rem 0;">Try It Now!</h4>
+                            <div class="demo-items-container">
+                                <div class="demo-item">
+                                    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=100&h=100&fit=crop" alt="Burger">
+                                    <div class="demo-item-info">
+                                        <h3>Classic Burger</h3>
+                                        <span class="price">₹199</span>
+                                    </div>
+                                    <button class="demo-add-to-cart-btn">Add</button>
+                                </div>
+                                <div class="demo-item">
+                                    <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=100&h=100&fit=crop" alt="Pizza">
+                                    <div class="demo-item-info">
+                                        <h3>Margherita Pizza</h3>
+                                        <span class="price">₹399</span>
+                                    </div>
+                                    <button class="demo-add-to-cart-btn">Add</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Demo Navigation -->
+                    <div class="demo-nav">
+                        <div class="demo-dots">
+                            <span class="demo-dot active" onclick="switchDemoScreen(0)"></span>
+                            <span class="demo-dot" onclick="switchDemoScreen(1)"></span>
+                            <span class="demo-dot" onclick="switchDemoScreen(2)"></span>
+                        </div>
+                        <div class="demo-actions">
+                            <button class="demo-nav-btn prev-btn" id="demoPrevBtn" onclick="prevDemoScreen()" style="visibility: hidden;">Back</button>
+                            <button class="demo-nav-btn next-btn" id="demoNextBtn" onclick="nextDemoScreen()">Next</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Popular Menu Items</h2>
+            <div class="menu-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="pizza">Pizza</button>
+                <button class="filter-btn" data-filter="burger">Burger</button>
+                <button class="filter-btn" data-filter="pasta">Pasta</button>
+                <button class="filter-btn" data-filter="dessert">Dessert</button>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-item" data-category="pizza">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=300&h=200&fit=crop" alt="Margherita Pizza">
+                        <div class="menu-overlay">
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-plus"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Margherita Pizza</h3>
+                        <p>Fresh mozzarella, tomato sauce, and basil</p>
+                        <div class="menu-price">
+                            <span class="price">₹399</span>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="burger">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=300&h=200&fit=crop" alt="Classic Burger">
+                        <div class="menu-overlay">
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-plus"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Classic Burger</h3>
+                        <p>Beef patty, lettuce, tomato, and special sauce</p>
+                        <div class="menu-price">
+                            <span class="price">₹199</span>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.6</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="pasta">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc353d2e5?w=300&h=200&fit=crop" alt="Spaghetti Carbonara">
+                        <div class="menu-overlay">
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-plus"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Spaghetti Carbonara</h3>
+                        <p>Creamy pasta with bacon and parmesan</p>
+                        <div class="menu-price">
+                            <span class="price">₹349</span>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.7</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="pizza">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=300&h=200&fit=crop" alt="Pepperoni Pizza">
+                        <div class="menu-overlay">
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-plus"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Pepperoni Pizza</h3>
+                        <p>Spicy pepperoni with mozzarella and tomato sauce</p>
+                        <div class="menu-price">
+                            <span class="price">₹449</span>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.9</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="burger">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=300&h=200&fit=crop" alt="Chicken Burger">
+                        <div class="menu-overlay">
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-plus"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Chicken Burger</h3>
+                        <p>Grilled chicken breast with avocado and mayo</p>
+                        <div class="menu-price">
+                            <span class="price">₹249</span>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.5</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="menu-item" data-category="dessert">
+                    <div class="menu-image">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=300&h=200&fit=crop" alt="Chocolate Cake">
+                        <div class="menu-overlay">
+                            <button class="add-to-cart-btn">
+                                <i class="fas fa-plus"></i>
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                    <div class="menu-content">
+                        <h3>Chocolate Cake</h3>
+                        <p>Rich chocolate cake with vanilla frosting</p>
+                        <div class="menu-price">
+                            <span class="price">₹149</span>
+                            <div class="rating">
+                                <i class="fas fa-star"></i>
+                                <span>4.8</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download App Section -->
+    <section class="download-app">
+        <div class="container">
+            <div class="download-content">
+                <div class="download-text">
+                    <h2>Download Our App</h2>
+                    <p>Get exclusive offers and track your order in real-time with our mobile app.</p>
+                    <div class="download-buttons">
+                        <a href="#" class="download-btn">
+                            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on App Store">
+                        </a>
+                        <a href="#" class="download-btn">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" alt="Get it on Google Play">
+                        </a>
+                    </div>
+                </div>
+                <div class="download-image">
+                    <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=300&h=400&fit=crop" alt="Mobile App">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>CraveBox</span>
+                    </div>
+                    <p>Bringing delicious food to your doorstep with love and care.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Support</h3>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <div class="contact-info">
+                        <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@fooddeliver.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Food Street, City, State 12345</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CraveBox. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal-overlay" id="cartModal">
+        <div class="cart-modal">
+            <div class="cart-header">
+                <h3>Your Cart</h3>
+                <button class="close-cart-btn" id="closeCartBtn"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="cart-items" id="cartItemsContainer">
+                <div class="empty-cart-msg">Your cart is empty</div>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total-row">
+                    <span>Total:</span>
+                    <span id="cartTotalValue">₹0</span>
+                </div>
+                <button class="checkout-btn" id="checkoutBtn" disabled>Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
